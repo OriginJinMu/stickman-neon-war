@@ -1,6 +1,10 @@
 __pycache__/
-*.pyc
-build_tmp/
-preview_*.png
-# 4K 60fps 原片约 190MB，建议通过 GitHub Releases 或 Git LFS 发布
-# neon_stickman_melee_v10_4K_60fps.mp4
+*.py[cod]
+*.mp4
+*.mov
+*.avi
+*.wav
+.DS_Store
+.vscode/
+dist/
+build/
