@@ -1,6 +1,6 @@
 __pycache__/
 *.pyc
 build_tmp/
-preview_sheet*.png
-# 4K 原片超过 GitHub 100MB 单文件限制，建议通过 GitHub Releases 或 Git LFS 发布
-# neon_stickman_melee_v9_4K_30fps.mp4
+preview_*.png
+# 4K 60fps 原片约 190MB，建议通过 GitHub Releases 或 Git LFS 发布
+# neon_stickman_melee_v10_4K_60fps.mp4
