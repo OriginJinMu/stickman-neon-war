@@ -1,6 +1,6 @@
 # Stickman Neon Duel v12 — 2分钟连续剧情 · 多方高手混战版
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-00f0ff.svg)](LICENSE)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-00f0ff.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-ffd700.svg)](https://www.python.org/)
 [![WebGL2](https://img.shields.io/badge/WebGL2-GLSL%20300%20es-ff2e4c.svg)](shader.glsl)
 
